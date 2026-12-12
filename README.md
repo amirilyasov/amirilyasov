@@ -9,7 +9,9 @@ Designing production multi-agent systems, zero-trust container runtimes, and det
 
 | Repository | Focus | Summary |
 |---|---|---|
-| [**`fortress-compose-lint`**](https://github.com/amirilyasov/fortress-compose-lint) | DevSecOps · Docker · Python | Pre-deploy Docker Compose security linter & live runtime drift auditor that evaluates **rendered** `docker compose config --format json` (defeating YAML anchors, `extends`, overrides, and `.env` masking). Zero required dependencies. |
+| [**`scoped-agent-hitl`**](https://github.com/amirilyasov/scoped-agent-hitl) | Multi-Agent · RBAC · HITL | Fail-closed multi-tenant KB projector and 3-gate Human-in-the-Loop escalation bridge — lets scoped/external agents operate on projected memory without leaking private records or exposing raw chat history to privileged orchestrators. |
+| [**`dual-llm-quarantine`**](https://github.com/amirilyasov/dual-llm-quarantine) | AI Security · Prompt Injection | Production Dual-LLM Quarantine pattern combining a zero-token fail-closed TTL sender allowlist, zero-tool triage boundary, header-authority separation, and strict deterministic ticket validation. |
+| [**`fortress-compose-lint`**](https://github.com/amirilyasov/fortress-compose-lint) | DevSecOps · Docker · Python | Pre-deploy Docker Compose security linter & live runtime drift auditor that evaluates **rendered** `docker compose config --format json` (defeating YAML anchors, `extends`, overrides, and `.env` masking). |
 | [**`safe-doc-fetch`**](https://github.com/amirilyasov/safe-doc-fetch) | AI Security · SSRF · Python | Hardened, read-only HTTPS document extractor built as an allowlisted tool for sandboxed LLM agents — clears `os.environ`, blocks SSRF across every redirect, enforces ZIP-bomb budgets, and neutralizes spoofed prompt-injection delimiters. |
 
 ---
