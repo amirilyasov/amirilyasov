@@ -1,7 +1,8 @@
 # Amir Ilyasov
 
-**AI Solutions Architect & Systems Builder** — New York, NY  
-Designing production multi-agent systems, zero-trust container runtimes, and deterministic LLM automation pipelines.
+**AI Solutions Architect & Enterprise Systems Builder** — New York, NY  
+
+I bridge **enterprise business domains and hands-on AI systems engineering**. Grounded in advising mid-market and large enterprise IT organizations on cross-functional IT operations, operating models, and business-outcome alignment, I translate manual enterprise workflows into **secure, reliable, deterministic multi-agent systems** — built with least-privilege container runtimes, prompt-injection boundaries, and human-in-the-loop governance.
 
 ---
 
